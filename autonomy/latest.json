@@ -1,7 +1,7 @@
 {
-  "startedAt": "2026-11-30T07:44:37.678Z",
-  "finishedAt": "2026-11-30T07:44:45.782Z",
-  "commit": "2bd57f9",
+  "startedAt": "2026-12-01T08:34:33.480Z",
+  "finishedAt": "2026-12-01T08:34:40.479Z",
+  "commit": "8a863cf",
   "checks": [
     {
       "id": "install-commands",
@@ -9,7 +9,7 @@
       "ok": true,
       "checked": 10,
       "findings": [],
-      "ms": 4435
+      "ms": 3856
     },
     {
       "id": "links",
@@ -17,7 +17,7 @@
       "ok": true,
       "checked": 231,
       "findings": [],
-      "ms": 28
+      "ms": 21
     },
     {
       "id": "dead-exports",
@@ -170,7 +170,7 @@
           ]
         }
       ],
-      "ms": 1172
+      "ms": 970
     },
     {
       "id": "api-reference",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "ms": 44
+      "ms": 31
     },
     {
       "id": "sdk-routes",
@@ -195,7 +195,7 @@
       "ok": true,
       "checked": 175,
       "findings": [],
-      "ms": 12
+      "ms": 9
     },
     {
       "id": "examples",
@@ -229,14 +229,14 @@
         },
         {
           "severity": "warn",
-          "what": "1 critical and 5 high vulnerabilities in shipped packages",
+          "what": "2 critical and 5 high vulnerabilities in shipped packages",
           "why": "known holes in what runs in production",
           "where": [
             "package-lock.json"
           ]
         }
       ],
-      "ms": 2404
+      "ms": 2105
     },
     {
       "id": "migrations",
