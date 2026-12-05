@@ -1,7 +1,7 @@
 {
-  "startedAt": "2026-12-05T07:22:37.549Z",
-  "finishedAt": "2026-12-05T07:22:45.260Z",
-  "commit": "fd08f4f",
+  "startedAt": "2026-12-05T07:57:25.751Z",
+  "finishedAt": "2026-12-05T08:58:36.035Z",
+  "commit": "04aca70",
   "checks": [
     {
       "id": "install-commands",
@@ -9,7 +9,7 @@
       "ok": true,
       "checked": 10,
       "findings": [],
-      "ms": 4187
+      "ms": 4768
     },
     {
       "id": "links",
@@ -17,13 +17,13 @@
       "ok": true,
       "checked": 231,
       "findings": [],
-      "ms": 19
+      "ms": 28
     },
     {
       "id": "dead-exports",
       "title": "Exports are used",
       "ok": true,
-      "checked": 1583,
+      "checked": 1572,
       "findings": [
         {
           "severity": "warn",
@@ -31,70 +31,6 @@
           "why": "dead code reads exactly like live code",
           "where": [
             "src/lib/appActivity.ts"
-          ]
-        },
-        {
-          "severity": "warn",
-          "what": "listConnections() is exported but only used inside its own file",
-          "why": "the export widens the surface without a caller to justify it",
-          "where": [
-            "src/lib/appConnect.ts"
-          ]
-        },
-        {
-          "severity": "warn",
-          "what": "standsFor() is exported but only used inside its own file",
-          "why": "the export widens the surface without a caller to justify it",
-          "where": [
-            "src/lib/appPermissions.ts"
-          ]
-        },
-        {
-          "severity": "warn",
-          "what": "currentInstructions() is exported but only used inside its own file",
-          "why": "the export widens the surface without a caller to justify it",
-          "where": [
-            "src/lib/autonomy3Improve.ts"
-          ]
-        },
-        {
-          "severity": "warn",
-          "what": "judgeMinEth() is exported but only used inside its own file",
-          "why": "the export widens the surface without a caller to justify it",
-          "where": [
-            "src/lib/autonomy3Judge.ts"
-          ]
-        },
-        {
-          "severity": "warn",
-          "what": "estimateUsd() is exported but only used inside its own file",
-          "why": "the export widens the surface without a caller to justify it",
-          "where": [
-            "src/lib/autonomy3Policy.ts"
-          ]
-        },
-        {
-          "severity": "warn",
-          "what": "steerSelling() is exported but only used inside its own file",
-          "why": "the export widens the surface without a caller to justify it",
-          "where": [
-            "src/lib/businessGrow.ts"
-          ]
-        },
-        {
-          "severity": "warn",
-          "what": "keepBooks() is exported but only used inside its own file",
-          "why": "the export widens the surface without a caller to justify it",
-          "where": [
-            "src/lib/businessRun.ts"
-          ]
-        },
-        {
-          "severity": "warn",
-          "what": "checkPrompt() is exported but only used inside its own file",
-          "why": "the export widens the surface without a caller to justify it",
-          "where": [
-            "src/lib/businessWork.ts"
           ]
         },
         {
@@ -123,14 +59,6 @@
         },
         {
           "severity": "warn",
-          "what": "hideTask() is exported but only used inside its own file",
-          "why": "the export widens the surface without a caller to justify it",
-          "where": [
-            "src/lib/people.ts"
-          ]
-        },
-        {
-          "severity": "warn",
           "what": "tasksOfJob() is exported and never used",
           "why": "dead code reads exactly like live code",
           "where": [
@@ -139,23 +67,7 @@
         },
         {
           "severity": "warn",
-          "what": "checkAllowed() is exported but only used inside its own file",
-          "why": "the export widens the surface without a caller to justify it",
-          "where": [
-            "src/lib/peopleCheck.ts"
-          ]
-        },
-        {
-          "severity": "warn",
           "what": "rulesPrompt() is exported but only used inside its own file",
-          "why": "the export widens the surface without a caller to justify it",
-          "where": [
-            "src/lib/peopleCheck.ts"
-          ]
-        },
-        {
-          "severity": "warn",
-          "what": "proofPrompt() is exported but only used inside its own file",
           "why": "the export widens the surface without a caller to justify it",
           "where": [
             "src/lib/peopleCheck.ts"
@@ -170,7 +82,7 @@
           ]
         }
       ],
-      "ms": 984
+      "ms": 1282
     },
     {
       "id": "api-reference",
@@ -187,7 +99,7 @@
           ]
         }
       ],
-      "ms": 33
+      "ms": 56
     },
     {
       "id": "sdk-routes",
@@ -195,7 +107,7 @@
       "ok": true,
       "checked": 175,
       "findings": [],
-      "ms": 9
+      "ms": 15
     },
     {
       "id": "examples",
@@ -213,30 +125,14 @@
       "findings": [
         {
           "severity": "warn",
-          "what": "@solana/kit is installed and nothing in Axon imports it",
-          "why": "an unused package is install time and attack surface for nothing",
-          "where": [
-            "package.json"
-          ]
-        },
-        {
-          "severity": "warn",
-          "what": "@solana/program-client-core is installed and nothing in Axon imports it",
-          "why": "an unused package is install time and attack surface for nothing",
-          "where": [
-            "package.json"
-          ]
-        },
-        {
-          "severity": "warn",
-          "what": "2 critical and 7 high vulnerabilities in shipped packages",
+          "what": "1 critical and 4 high vulnerabilities in shipped packages",
           "why": "known holes in what runs in production",
           "where": [
             "package-lock.json"
           ]
         }
       ],
-      "ms": 2469
+      "ms": 1705
     },
     {
       "id": "migrations",
@@ -248,7 +144,141 @@
     }
   ],
   "errors": 0,
-  "warnings": 22,
-  "changed": false,
-  "changes": []
+  "warnings": 9,
+  "changed": true,
+  "changes": [
+    {
+      "what": "dropped the export from listConnections()",
+      "where": "src/lib/appConnect.ts",
+      "files": [
+        "src/lib/appConnect.ts"
+      ],
+      "status": "applied"
+    },
+    {
+      "what": "dropped the export from standsFor()",
+      "where": "src/lib/appPermissions.ts",
+      "files": [
+        "src/lib/appPermissions.ts"
+      ],
+      "status": "applied"
+    },
+    {
+      "what": "dropped the export from currentInstructions()",
+      "where": "src/lib/autonomy3Improve.ts",
+      "files": [
+        "src/lib/autonomy3Improve.ts"
+      ],
+      "status": "applied"
+    },
+    {
+      "what": "dropped the export from judgeMinEth()",
+      "where": "src/lib/autonomy3Judge.ts",
+      "files": [
+        "src/lib/autonomy3Judge.ts"
+      ],
+      "status": "applied"
+    },
+    {
+      "what": "dropped the export from estimateUsd()",
+      "where": "src/lib/autonomy3Policy.ts",
+      "files": [
+        "src/lib/autonomy3Policy.ts"
+      ],
+      "status": "applied"
+    },
+    {
+      "what": "dropped the export from steerSelling()",
+      "where": "src/lib/businessGrow.ts",
+      "files": [
+        "src/lib/businessGrow.ts"
+      ],
+      "status": "applied"
+    },
+    {
+      "what": "dropped the export from keepBooks()",
+      "where": "src/lib/businessRun.ts",
+      "files": [
+        "src/lib/businessRun.ts"
+      ],
+      "status": "applied"
+    },
+    {
+      "what": "dropped the export from checkPrompt()",
+      "where": "src/lib/businessWork.ts",
+      "files": [
+        "src/lib/businessWork.ts"
+      ],
+      "status": "applied"
+    },
+    {
+      "what": "tried to drop the export from settledTo(), put it back",
+      "where": "src/lib/businessWork.ts",
+      "files": [
+        "src/lib/businessWork.ts"
+      ],
+      "status": "reverted",
+      "reason": "the test suite failed: Test Files  1 failed | 299 passed | 2 skipped (302)"
+    },
+    {
+      "what": "dropped the export from hideTask()",
+      "where": "src/lib/people.ts",
+      "files": [
+        "src/lib/people.ts"
+      ],
+      "status": "applied"
+    },
+    {
+      "what": "dropped the export from checkAllowed()",
+      "where": "src/lib/peopleCheck.ts",
+      "files": [
+        "src/lib/peopleCheck.ts"
+      ],
+      "status": "applied"
+    },
+    {
+      "what": "tried to drop the export from rulesPrompt(), put it back",
+      "where": "src/lib/peopleCheck.ts",
+      "files": [
+        "src/lib/peopleCheck.ts"
+      ],
+      "status": "reverted",
+      "reason": "the test suite failed: Test Files  1 failed | 299 passed | 2 skipped (302)"
+    },
+    {
+      "what": "dropped the export from proofPrompt()",
+      "where": "src/lib/peopleCheck.ts",
+      "files": [
+        "src/lib/peopleCheck.ts"
+      ],
+      "status": "applied"
+    },
+    {
+      "what": "tried to drop the export from sendPayout(), put it back",
+      "where": "src/lib/peoplePay.ts",
+      "files": [
+        "src/lib/peoplePay.ts"
+      ],
+      "status": "reverted",
+      "reason": "the test suite failed: Test Files  1 failed | 299 passed | 2 skipped (302)"
+    },
+    {
+      "what": "tried to add 26 public routes to the API reference, put it back",
+      "where": "src/app/api/openapi/route.ts",
+      "files": [
+        "src/app/api/openapi/route.ts"
+      ],
+      "status": "reverted",
+      "reason": "the test suite failed: Test Files  1 failed | 299 passed | 2 skipped (302)"
+    },
+    {
+      "what": "updated 6 locked packages to patched versions with npm audit fix (no major-version bumps)",
+      "where": "package-lock.json",
+      "files": [
+        "package.json",
+        "package-lock.json"
+      ],
+      "status": "applied"
+    }
+  ]
 }
