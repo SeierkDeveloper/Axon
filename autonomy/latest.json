@@ -1,7 +1,7 @@
 {
-  "startedAt": "2026-12-11T07:57:39.541Z",
-  "finishedAt": "2026-12-11T07:57:47.401Z",
-  "commit": "8195bfc",
+  "startedAt": "2026-12-12T07:43:59.907Z",
+  "finishedAt": "2026-12-12T07:44:10.076Z",
+  "commit": "532d708",
   "checks": [
     {
       "id": "install-commands",
@@ -9,7 +9,7 @@
       "ok": true,
       "checked": 10,
       "findings": [],
-      "ms": 4224
+      "ms": 5383
     },
     {
       "id": "links",
@@ -17,7 +17,7 @@
       "ok": true,
       "checked": 231,
       "findings": [],
-      "ms": 17
+      "ms": 32
     },
     {
       "id": "dead-exports",
@@ -170,7 +170,7 @@
           ]
         }
       ],
-      "ms": 1078
+      "ms": 1347
     },
     {
       "id": "api-reference",
@@ -187,7 +187,7 @@
           ]
         }
       ],
-      "ms": 37
+      "ms": 58
     },
     {
       "id": "sdk-routes",
@@ -195,7 +195,7 @@
       "ok": true,
       "checked": 175,
       "findings": [],
-      "ms": 9
+      "ms": 14
     },
     {
       "id": "examples",
@@ -203,7 +203,7 @@
       "ok": true,
       "checked": 44,
       "findings": [],
-      "ms": 3
+      "ms": 5
     },
     {
       "id": "packages",
@@ -236,7 +236,7 @@
           ]
         }
       ],
-      "ms": 2489
+      "ms": 3325
     },
     {
       "id": "migrations",
